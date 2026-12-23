@@ -118,7 +118,18 @@ Every project below is live, and most have a **one-click demo**, so you can expl
 <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>WebGL</code></p>
 <p><a href="https://game-dev-portfolio-eta.vercel.app"><b>Live</b></a> · <a href="https://github.com/JoshuaMColon/game-dev-portfolio">Code</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://github-stats-card-xi.vercel.app">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/cards/github-stats-card-dark.webp">
+<img src="assets/cards/github-stats-card-light.webp" alt="GitHub Profile Stats Card screenshot" width="100%">
+</picture>
+</a>
+<h3>GitHub Profile Stats Card</h3>
+<p>Search any GitHub username to view a live profile card with avatar, bio, follower stats, top repositories by stars, and a language breakdown — powered by a Vercel serverless function that keeps the GitHub token server-side with edge caching.</p>
+<p><code>React</code> <code>Vite</code> <code>Vercel Functions</code> <code>GitHub REST API</code></p>
+<p><a href="https://github-stats-card-xi.vercel.app"><b>Live</b></a> · <a href="https://github.com/JoshuaMColon/github-stats-card">Code</a></p>
+</td>
 </tr>
 </table>
 
